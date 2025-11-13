@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Algue Beauté — Transformation des algues en cosmétiques</title>
+  <meta name="description" content="Algue Beauté — produits cosmétiques naturels extraits d'algues marines. Innovation, qualité, beauté marine." />
+
+  <style>
+  :root{
+    --accent:#0ea5a1;
+    --deep:#083344;
+    --gold:#caa34a;
+    --bg:#f6fbfb;
+    --card:#ffffff;
+    --muted:#6b7280;
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#f8fffe 0%, #eef8f8 100%);color:var(--deep)}
+  
+  /* ✅ Bandeau défilant ajouté */
+  .marquee{
+    background:var(--accent);
+    color:white;
+    font-weight:600;
+    padding:8px 0;
+    text-align:center;
+    overflow:hidden;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+  }
+  .marquee span{
+    display:inline-block;
+    white-space:nowrap;
+    animation:scrollText 18s linear infinite;
+  }
+  @keyframes scrollText{
+    0%{transform:translateX(100%)}
+    100%{transform:translateX(-100%)}
+  }
+
+  header{position:sticky;top:40px;backdrop-filter:blur(6px);background:linear-gradient(90deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));border-bottom:1px solid rgba(13,42,45,0.05);z-index:50}
+  .container{max-width:1100px;margin:0 auto;padding:28px}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;gap:12px;align-items:center}
+  .logo{width:56px;height:56px;display:inline-flex;align-items:center;justify-content:center}
+  .logo img{width:100%;height:100%;object-fit:contain}
+  .site-name{font-weight:700;font-size:18px}
+  nav a{margin-left:18px;text-decoration:none;color:var(--deep);font-weight:600}
+  .cta{background:var(--accent);color:white;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:700}
+
+  .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:56px 0}
+  .hero-left h1{font-size:40px;margin:0;line-height:1.02}
+  .lead{color:var(--muted);margin-top:12px;font-size:18px}
+  .hero-ctas{margin-top:18px;display:flex;gap:12px}
+  .secondary{background:transparent;border:2px solid var(--accent);padding:10px 16px;border-radius:12px;color:var(--deep);font-weight:700}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:26px}
+  .card{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 8px 20px rgba(9,30,30,0.06);transition:transform .28s,box-shadow .28s}
+  .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(9,30,30,0.08)}
+  .product-img{height:180px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#fff}
+  .product-img img{width:100%;height:100%;object-fit:cover}
+  .price{color:var(--accent);font-weight:800;margin-top:8px}
+
+  .steps{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .step{flex:1;min-width:200px;background:linear-gradient(180deg, rgba(14,165,161,0.06), rgba(10,120,116,0.03));padding:16px;border-radius:12px}
+  .step h4{margin:0}
+
+  footer{padding:36px 0;margin-top:40px;background:linear-gradient(180deg, rgba(8,51,68,0.02), transparent)}
+  .footer-grid{display:flex;gap:20px;flex-wrap:wrap}
+
+  @media (max-width:900px){.hero{grid-template-columns:1fr}.logo{width:48px;height:48px}.hero-left h1{font-size:30px}header{top:48px}}
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Texte défilant -->
+  <div class="marquee">
+    <span>Projet académique ISM MBOUR — Responsable du groupe : Seynabou Fall</span>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">
+          <img src="algue.png" alt="Logo Algue Beauté">
+        </div>
+        <div>
+          <div class="site-name">Algue Beauté</div>
+          <div style="font-size:12px;color:var(--muted)">Nature &amp; Science - Cosmétiques marins</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#produits">Produits</a>
+        <a href="#process">Transformation</a>
+        <a href="#apropos">À propos</a>
+        <a class="cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Beauté marine, formulée par la nature.</h1>
+        <p class="lead">Nous transformons les algues récoltées durablement en actifs cosmétiques puissants — crèmes hydratantes, sérums nutritifs et masques revitalisants.</p>
+        <div class="hero-ctas">
+          <a class="cta" href="#produits">Découvrir nos produits</a>
+          <a class="secondary" href="#process">Voir le processus</a>
+        </div>
+
+        <div style="margin-top:24px;border-radius:16px;overflow:hidden;box-shadow:0 8px 20px rgba(9,30,30,0.08)">
+          <img src="photo.png" alt="Beauté marine" style="width:100%;height:auto;display:block">
+        </div>
+
+        <div id="produits" style="margin-top:28px">
+          <div style="font-weight:700;margin-bottom:8px">Nos best-sellers</div>
+          <div class="grid">
+            <article class="card">
+              <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1590158264974-6b3e928e6b1d?auto=format&fit=crop&w=600&q=80" alt="Sérum à base d'algues">
+              </div>
+              <h3>Hydra-Algue Sérum</h3>
+              <p class="muted">Concentré marin hydratant — 98% d'ingrédients naturels. Étiquette : Hydra-Algue.</p>
+              <div class="price">15 000 CFA</div>
+            </article>
+
+            <article class="card">
+              <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1600185365483-26d7e5c3f4c2?auto=format&fit=crop&w=600&q=80" alt="Masque revitalisant aux algues">
+              </div>
+              <h3>Masque Revitalisant</h3>
+              <p class="muted">Masque nutritif à base d'algues rouges. Étiquette : Revita-Marine.</p>
+              <div class="price">9 500 CFA</div>
+            </article>
+
+            <article class="card">
+              <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1585366119957-e9730b6d0d86?auto=format&fit=crop&w=600&q=80" alt="Crème marine nourrissante">
+              </div>
+              <h3>Crème Marine Nourrissante</h3>
+              <p class="muted">Texture riche pour peaux sèches. Étiquette : AlguePure.</p>
+              <div class="price">12 000 CFA</div>
+            </article>
+
+            <article class="card">
+              <div class="product-img">
+                <img src="photo.png" alt="Nouveau produit Algue Beauté">
+              </div>
+              <h3>Édition spéciale</h3>
+              <p class="muted">Découvrez notre nouvelle création à base d’algues pures.</p>
+              <div class="price">À venir</div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+
+      <aside style="padding:18px;background:linear-gradient(135deg,#f0fffb,#ecf9ff);border-radius:16px;box-shadow:0 10px 30px rgba(9,30,30,0.06)">
+        <h3 style="margin:0 0 10px 0">Pourquoi les algues ?</h3>
+        <p style="margin:0;color:var(--muted)">Les algues sont riches en polysaccharides, minéraux et antioxydants — ingrédients parfaits pour la beauté et la santé de la peau.</p>
+      </aside>
+    </section>
+
+    <section id="process">
+      <h2>Notre processus de transformation</h2>
+      <p class="lead">De la récolte durable aux formules testées en laboratoire — transparence et qualité à chaque étape.</p>
+      <div class="steps">
+        <div class="step card"><h4>1. Récolte durable</h4><p class="muted">Collecte manuelle contrôlée pour préserver les habitats marins.</p></div>
+        <div class="step card"><h4>2. Extraction verte</h4><p class="muted">Techniques d'extraction douce, sans solvants agressifs.</p></div>
+        <div class="step card"><h4>3. Formulation</h4><p class="muted">Formules testées dermatologiquement pour efficacité et douceur.</p></div>
+        <div class="step card"><h4>4. Conditionnement responsable</h4><p class="muted">Emballages recyclables et étiquetage transparent.</p></div>
+      </div>
+    </section>
+
+    <section id="apropos" style="margin-top:28px;display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start">
+      <div>
+        <h2>À propos d'Algue Beauté</h2>
+        <p class="muted">Algue Beauté est une marque engagée qui allie savoir-faire local et recherche cosmétique pour offrir des soins naturels et performants.</p>
+        <h3>Projet académique</h3>
+        <p class="muted">Projet du groupe de l'ISM MBOUR (Institut Supérieur de Management de Mbour). Responsable du Groupe : <strong>Seynabou Fall</strong>.</p>
+      </div>
+
+      <aside id="contact" class="card">
+        <h3>Contact &amp; commandes</h3>
+        <p class="muted">Envie d'offrir nos produits dans votre boutique ou d'en savoir plus ?</p>
+        <form onsubmit="handleSubmit(event)">
+          <label>Nom</label><input required type="text" name="name" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(8,51,68,0.06);margin-bottom:10px" />
+          <label>Email</label><input required type="email" name="email" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(8,51,68,0.06);margin-bottom:10px" />
+          <label>Message</label><textarea required name="message" rows="4" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(8,51,68,0.06);margin-bottom:10px"></textarea>
+          <button type="submit" class="cta" style="width:100%">Envoyer</button>
+        </form>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+        <div>
+          <strong>Algue Beauté</strong>
+          <div style="color:var(--muted);font-size:13px">© Algue Beauté — Tous droits réservés</div>
+        </div>
+        <div class="footer-grid">
+          <div style="color:var(--muted);font-size:13px">Email: contact@alguebeaute.example</div>
+          <div style="color:var(--muted);font-size:13px">Tel: +221 77 000 00 00</div>
+        </div>
+      </div>
+      <hr style="margin:20px 0;border:none;border-top:1px solid rgba(8,51,68,0.05)" />
+      <div style="text-align:center;font-size:13px;color:var(--muted)">
+        Projet académique ISM MBOUR — Responsable du groupe : <strong>Seynabou Fall</strong>
+      </div>
+      <div style="text-align:center;margin-top:24px">
+        <img src="photo.png" alt="Algue Beauté nature" style="max-width:280px;width:80%;border-radius:12px;box-shadow:0 6px 18px rgba(9,30,30,0.08)">
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+      const href=a.getAttribute('href');
+      if(href.length>1){e.preventDefault();document.querySelector(href).scrollIntoView({behavior:'smooth'})}
+    });
+  });
+  function handleSubmit(e){e.preventDefault();const d=Object.fromEntries(new FormData(e.target));alert('Merci '+(d.name||'')+' — message reçu !');e.target.reset();}
+  </script>
+</body>
+</html>
